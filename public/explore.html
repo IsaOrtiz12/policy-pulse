@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore | Policy Pulse</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- js libraries: chart.js  and SweetAlert2  -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="explore.js" defer></script>
+</head>
+
+<body>
+    <nav>
+        <a href="index.html" class="logo">Policy Pulse</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="explore.html" class="active">Explore</a>
+            <a href="about.html">About</a>
+        </div>
+    </nav>
+
+    <main>
+        <h1>Explore Recent Documents</h1>
+
+        <form id="filterForm" class="filters">
+            <input type="text" id="search" placeholder="Search by keyword">
+
+            <select id="agency">
+                <option value="">All agencies</option>
+                <option value="agriculture-department">Agriculture</option>
+                <option value="education-department">Education</option>
+                <option value="energy-department">Energy</option>
+                <option value="environmental-protection-agency">Environmental Protection Agency</option>
+                <option value="health-and-human-services-department">Health and Human Services</option>
+                <option value="homeland-security-department">Homeland Security</option>
+                <option value="transportation-department">Transportation</option>
+            </select>
+
+            <select id="type">
+                <option value="">All document types</option>
+                <option value="RULE">Rule</option>
+                <option value="PRORULE">Proposed Rule</option>
+                <option value="NOTICE">Notice</option>
+                <option value="PRESDOCU">Presidential Document</option>
+            </select>
+
+            <label for="since">Published since:
+                <input type="date" id="since">
+            </label>
+
+            <button type="submit" class="button">Search</button>
+        </form>
+
+
+
+        
+        <section class="chart-box">
+            <h2>Which agencies are in these results?</h2>
+            <canvas id="agencyChart"></canvas>
+        </section>
+
+        <section>
+            <h2 id="resultsHeading">Results</h2>
+            <div id="results" class="card-grid">
+                <p class="muted">Loading documents...</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>Data from the <a href="https://www.federalregister.gov/" target="_blank">Federal Register</a>.</footer>
+</body>
+
+</html>

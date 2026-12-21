@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Policy Pulse</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="home.js" defer></script>
+</head>
+
+<body>
+    <nav>
+        <a href="index.html" class="logo">Policy Pulse</a>
+        <div class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="explore.html">Explore</a>
+            <a href="about.html">About</a>
+        </div>
+    </nav>
+
+
+
+
+    <header class="hero">
+        <h1>See what the federal government is publishing</h1>
+        <p>Without digging through everything else first.</p>
+        <a href="explore.html" class="button">Start exploring</a>
+    </header>
+
+
+
+    
+    <main>
+        <section class="steps">
+            <div class="step">
+                <h3>Search</h3>
+                <p>Look up a topic like "climate," "student loans," or "housing."</p>
+            </div>
+            <div class="step">
+                <h3>Filter</h3>
+                <p>Narrow results by agency, document type, or date.</p>
+            </div>
+            <div class="step">
+                <h3>Save</h3>
+                <p>Add documents to your reading list to come back to later.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Your Reading List</h2>
+            <p class="muted">Documents saved from the Explore page show up here.</p>
+            <div id="savedList" class="card-grid">
+                <p class="muted">Loading your reading list...</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>Data from the <a href="https://www.federalregister.gov/" target="_blank">Federal Register</a>.</footer>
+</body>
+
+</html>
